@@ -1,0 +1,6 @@
+{
+  "name": "SANAVX STUDIO",
+  "description": "Premium creative digital agency specializing in content creation, brand strategy, video editing, and modern digital experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

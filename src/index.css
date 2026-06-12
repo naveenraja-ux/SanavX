@@ -1,0 +1,80 @@
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@900,700,500,400&f[]=general-sans@700,600,500,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Satoshi", "General Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-accent: #0479F6;
+  --color-accent-glow: rgba(4, 121, 246, 0.25);
+  --color-surface-bg: #000000;
+  --color-surface-card: #0A0A0A;
+  --color-surface-pop: #111111;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #A1A1AA;
+  --color-border-brand: rgba(255, 255, 255, 0.08);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F1F22;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0479F6;
+}
+
+/* Selection */
+::selection {
+  background-color: #0479F6;
+  color: #FFFFFF;
+}
+
+@layer utilities {
+  /* Infinite Marquee Animation styles */
+  .animate-marquee {
+    animation: marquee 30s linear infinite;
+  }
+  
+  .animate-marquee-reverse {
+    animation: marquee-reverse 30s linear infinite;
+  }
+
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+
+  @keyframes marquee-reverse {
+    0% { transform: translateX(-50%); }
+    100% { transform: translateX(0%); }
+  }
+
+  /* Text Reveal & Blur Reveal helper animations if done via CSS on load */
+  .text-glow {
+    text-shadow: 0 0 40px rgba(4, 121, 246, 0.3);
+  }
+
+  .accent-light {
+    filter: blur(140px);
+    will-change: transform;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
